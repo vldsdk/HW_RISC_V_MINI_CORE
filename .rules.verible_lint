@@ -1,0 +1,8 @@
+# Enable the rule and set specific styles
+parameter-name-style=parameter_style:ALL_CAPS,localparam_style:ALL_CAPS
+
+# OR use a custom regex for strict naming (e.g., must start with 'P_')
+#parameter-name-style=parameter_style_regex:^P_[A-Z0-9_]+$
+
+#  SETUP
+# --rules_config_search
